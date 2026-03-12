@@ -1,0 +1,16 @@
+# Python Virtual Environments
+.venv/
+env/
+venv/
+__pycache__/
+*.pyc
+
+# Node Modules (Frontend)
+node_modules/
+dist/
+.env
+
+# Large Datasets and Model Files
+Backend/*.csv
+Backend/*.pkl
+Backend/amazon_dataset (1).csv
